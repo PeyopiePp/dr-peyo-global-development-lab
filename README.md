@@ -1,21 +1,32 @@
-# Dr. Peyo Global Development
+# Dr. Peyo Global Development Lab
 
-Welcome to Dr. Peyo Global Development.
+A multidisciplinary open-source learning, engineering, software, electronics, and creator-technology workspace maintained by Peyo (pie) Pp.
 
-A multidisciplinary open-source development project.
+## Project areas
+- 01 — JavaScript and Web Development
+- 02 — Python and Artificial Intelligence
+- 03 — Android and Apple Development
+- 04 — Linux and Raspberry Pi
+- 05 — Electronics, Radio, and Radar
+- 06 — Engineering
+- 07 — Gaming and Lumia Stream
+- 08 — Documentation
+- 09 — Downloads and Releases
 
-## Areas
-- JavaScript and Web Development
-- Python and Artificial Intelligence
-- Android and Mobile Development
-- Linux and Raspberry Pi
-- Electronics and Engineering
-- Gaming and Lumia Stream
-- Documentation and Releases
+## Project principles
+- Open documentation and reproducible development.
+- Prefer free and accessible learning resources where possible.
+- Preserve existing user data and project history.
+- Never publish credentials, API keys, tokens, private personal data, or unredacted logs.
 
-## Project
-Maintainer: Peyo
-Platform: SourceForge
-Repository: Git
+## Analytics snapshot
+See [verified Beacons public counters — 13 December 2026](08-Documentation/analytics/public-counters-2026-12-13.md). These are a dated snapshot, not live counters.
 
-More documentation and releases will be added progressively.
+## Repositories
+- GitHub: https://github.com/PeyopiePp/dr-peyo-global-development-lab
+- SourceForge: https://sourceforge.net/p/dr-peyo-global-development/code/
+
+## License
+MIT — see [LICENSE](LICENSE).
+
+Maintainer: Peyo (pie) Pp
